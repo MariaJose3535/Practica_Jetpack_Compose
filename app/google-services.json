@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765710668360",
+    "project_id": "compose-firebase-codelab-70192",
+    "storage_bucket": "compose-firebase-codelab-70192.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765710668360:android:20a5cc1a36aa0bc012be7d",
+        "android_client_info": {
+          "package_name": "com.example.jetpackcompose"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNfqff0mx_7TUrQe-ChKKktuP4_oqBFEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
